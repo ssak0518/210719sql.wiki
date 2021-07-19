@@ -1,1 +1,1 @@
-Welcome to the 210719mysql wiki!
+Welcome to the 210719sql wiki!
