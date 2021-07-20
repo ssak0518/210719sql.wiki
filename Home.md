@@ -1,1 +1,1 @@
-Welcome to the 210719sql wiki!
+SQL 기록 
